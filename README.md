@@ -34,7 +34,7 @@ The MoSDeF-GOMC documentation is located [here](https://mosdef-gomc.readthedocs.
 
 The recommended MoSDeF-GOMC package installation is with [mamba](https://github.com/mamba-org/mamba):
 
-`conda create --name mosdef_gomc python=3.10`
+`conda create --name mosdef_gomc`
 
 `conda activate mosdef_gomc`
 
@@ -45,6 +45,6 @@ The recommended MoSDeF-GOMC package installation is with [mamba](https://github.
 
 The MoSDeF-GOMC package is also available via conda, but conda has had some issues pulling the most recent packages (user beware):
 
-`conda create --name mosdef_gomc -c conda-forge mosdef-gomc python=3.10`
+`conda create --name mosdef_gomc -c conda-forge mosdef-gomc`
 
  NOTE: conda has had some issues pulling the most recent packages, so a mamba installation is recommended.
